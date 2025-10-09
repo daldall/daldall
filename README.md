@@ -36,26 +36,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=daldall&show_icons=true&theme=tokyonight&border_radius=10" height="170" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daldall&layout=compact&theme=tokyonight&border_radius=10" height="170" alt="Top Languages"/>
-
-</div>
-
----
-
-### ✨ GitHub Streak
-
-<div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=daldall&theme=tokyonight&hide_border=true&border_radius=10" height="180" alt="GitHub Streak"/>
-
-</div>
-
----
 
 ### 🧩 Fun Touches
 
