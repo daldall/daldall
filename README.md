@@ -36,17 +36,6 @@
 
 ---
 
-
-### 🧩 Fun Touches
-
-<div align="center">
-
-  <img src="https://github-profile-trophy.vercel.app/?username=daldall&theme=onedark&no-frame=true&margin-w=5&row=1" alt="Trophy"/>
-
-</div>
-
----
-
 ### 📬 Let's Connect
 
 <div align="center">
