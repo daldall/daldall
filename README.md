@@ -1,10 +1,8 @@
-<!-- PROFILE README BY AFDAL RHMAN -->
 <div align="center">
 
 # 👋 Hello, I'm <span style="color:#58a6ff;">Afdal</span>
 
-<!-- ANIMATED ROLE SECTION -->
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=🎓+Software+Engineering+Student;💻+Web+Developer;🎨+UI%2FUX+Enthusiast;🌍+Always+Learning+Something+New)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=🎓+Software+Engineering+Student;💻+Web+Developer;🐧+Computer+&+Linux+Expert;🤖+AI+Integration+Enthusiast)
 
 </div>
 
@@ -12,7 +10,7 @@
 
 <div align="center">
 
-🌱 *"Turning ideas into impactful digital experiences through clean, creative code."*
+🌱 *"Building robust web applications and AI-integrated solutions through clean, efficient code."*
 
 </div>
 
@@ -22,17 +20,18 @@
 
 <div align="center">
   
-  <img src="https://skillicons.dev/icons?i=php,laravel,javascript,mysql,figma,bootstrap,html,css" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,vue,javascript,mysql,linux,ubuntu,bootstrap,html,css,figma" />
   
 </div>
 
 ---
 
-### 🚀 Current Focus
+### 🚀 Current Focus & Engineering Interests
 
-- 🧠 Mastering **Laravel’s advanced backend ecosystem**.  
-- ⚡ Deepening **JavaScript** for interactive UI & dynamic experiences.  
-- 🗃️ Exploring **database optimization** & clean architecture principles.  
+- 🧠 Mastering the **Laravel ecosystem** and **Vue.js** for building scalable, modern full-stack applications.  
+- 🤖 Exploring AI integrations (like Gemini API) for automating data extraction and enhancing user experiences.  
+- 🐧 Optimizing development workflows within **Linux/Ubuntu** environments.
+- 🗃️ Deepening knowledge in database architecture and secure system design.  
 
 ---
 
@@ -44,11 +43,3 @@
 </div>
 
 ---
-
-<div align="center">
-
-### 💫 “Keep learning, keep building, keep inspiring.”
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-</div>
