@@ -27,31 +27,13 @@
 
 ---
 
+### 🚀 Current Focus & Engineering Interests
 
-<h2 align="center">🚀 Current Focus</h2>
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" width="50" alt="" /></td>
-    <td>Mastering the <b>Laravel ecosystem</b> and <b>Vue.js</b> for scalable full-stack applications</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Snake/3D/snake_3d.png" width="50" alt="" /></td>
-    <td>Building programs and tools with <b>Python</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="50" alt="" /></td>
-    <td>Exploring <b>AI integrations</b> (like Gemini API) for data extraction and better user experiences</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Penguin/3D/penguin_3d.png" width="50" alt="" /></td>
-    <td>Optimizing development workflows on <b>Linux/Ubuntu</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Card%20file%20box/3D/card_file_box_3d.png" width="50" alt="" /></td>
-    <td>Deepening <b>database architecture</b> and secure system design</td>
-  </tr>
-</table>
+- 🧠 Mastering the **Laravel ecosystem** and **Vue.js** for building scalable, modern full-stack applications.
+- 🐍 Building programs and tools with **Python**.
+- 🤖 Exploring AI integrations (like Gemini API) for automating data extraction and enhancing user experiences.
+- 🐧 Optimizing development workflows within **Linux/Ubuntu** environments.
+- 🗃️ Deepening knowledge in database architecture and secure system design.
 
 ---
 
