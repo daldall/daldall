@@ -10,29 +10,23 @@
 
 ---
 
-<h2 align="center">🛠️ Tech Stack</h2>
+### 🛠️ Tech Stack
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="80" alt="" /><br/>
-      <b>Languages</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=php,python,javascript,html,css&perline=3" alt="PHP, Python, JavaScript, HTML, CSS" />
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="80" alt="" /><br/>
-      <b>Frameworks & Database</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=laravel,vue,bootstrap,mysql&perline=2" alt="Laravel, Vue, Bootstrap, MySQL" />
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hammer%20and%20wrench/3D/hammer_and_wrench_3d.png" width="80" alt="" /><br/>
-      <b>Tools</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=linux,ubuntu,figma&perline=3" alt="Linux, Ubuntu, Figma" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=php,python,javascript,html,css" />
+
+**Frameworks & Database**<br/>
+<img src="https://skillicons.dev/icons?i=laravel,vue,bootstrap,mysql" />
+
+**Tools & Environment**<br/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,figma" />
+
+</div>
 
 ---
+
 
 <h2 align="center">🚀 Current Focus</h2>
 
