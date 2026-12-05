@@ -83,15 +83,6 @@
   </tr>
 </table>
 
----
-
-<h2 align="center">🏙️ 3D Contributions</h2>
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
-</div>
-
----
 
 <div align="center">
 
