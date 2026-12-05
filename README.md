@@ -37,28 +37,19 @@
 
 ---
 
-<h2 align="center">📂 Featured Projects</h2>
+### 📂 Featured Projects
 
-<table align="center">
-  <tr>
-    <td align="center" width="220">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Open%20file%20folder/3D/open_file_folder_3d.png" width="70" alt="" /><br/>
-      <a href="https://github.com/daldall/DompetKu"><b>DompetKu</b></a><br/>
-      <code>Blade</code>
-    </td>
-    <td align="center" width="220">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Open%20file%20folder/3D/open_file_folder_3d.png" width="70" alt="" /><br/>
-      <a href="https://github.com/daldall/StudiiAI"><b>StudiiAI</b></a><br/>
-      <code>PHP</code>
-    </td>
-    <td align="center" width="220">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Open%20file%20folder/3D/open_file_folder_3d.png" width="70" alt="" /><br/>
-      <a href="https://github.com/daldall/drink-shop"><b>drink-shop</b></a><br/>
-      <code>JavaScript</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
+| Project | Main Language |
+|:---:|:---:|
+| [**DompetKu**](https://github.com/daldall/DompetKu) | Blade |
+| [**StudiiAI**](https://github.com/daldall/StudiiAI) | PHP |
+| [**drink-shop**](https://github.com/daldall/drink-shop) | JavaScript |
+
+</div>
+
+---
 
 <div align="center">
 
