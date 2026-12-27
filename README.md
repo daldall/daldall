@@ -1,84 +1,62 @@
-<div align="center">
+# Dika Alif Prahara
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:a371f7&height=220&section=header&text=Hi%2C%20I%27m%20Afdal&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer%20%C2%B7%20Python%20Programmer%20%C2%B7%20AI%20Enthusiast&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Hi, I'm Afdal" />
+Full-stack developer working across Laravel, Next.js, React, TypeScript, and Python. Currently building web applications for personal finance and regional travel, while studying AI agents and distributed systems.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Laravel+%26+Vue.js+Developer;Python+Programmer;Computer+%26+Linux+Expert;AI+Integration+Enthusiast" alt="Software Engineering Student, Web Developer, Python Programmer" />
-
-<br/>
-
-<a href="mailto:afdalrahman459@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://instagram.com/dallrhmn_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<img src="https://komarev.com/ghpvc/?username=daldall&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
+[Portfolio](https://dikaalif.my.id) · [LinkedIn](https://linkedin.com/in/dika-alif-prahara) · [Email](mailto:dikaalifprahara@gmail.com) · [Instagram](https://instagram.com/dikaalif_) · [Repositories](https://github.com/dikaalif?tab=repositories)
 
 ---
 
-## 👨‍💻 About Me
+## Current focus
 
-```python
-class Afdal:
-    role        = "Software Engineering Student"
-    builds      = ["Web Applications", "Python Tools", "AI Integrations"]
-    environment = "Linux / Ubuntu"
-    motto       = "Clean, efficient code. Robust solutions."
-```
-
-- 🧠 Mastering the **Laravel** ecosystem and **Vue.js** for scalable full-stack apps
-- 🤖 Exploring AI integrations such as the **Gemini API** for automated data extraction
-- 🗃️ Deepening my knowledge of **database architecture** and **secure system design**
-- 🐧 Optimizing my development workflow on **Linux**
+| Track | Area | Notes |
+| :--- | :--- | :--- |
+| `BUILD` | **Smart Budgeting Web App** | `[Add a 1-sentence summary and repo link]` |
+| `BUILD` | **Banyuwangi Travel Platform** | `[Add a 1-sentence summary and repo link]` |
+| `LEARN` | **AI Agents** | Active study |
+| `LEARN` | **Distributed Systems** | Active study |
 
 ---
 
-## 🛠️ Tech Stack
+## Stack
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=php,python,js,html,css" alt="PHP, Python, JavaScript, HTML, CSS" />
-
-**Frameworks & Database**
-
-<img src="https://skillicons.dev/icons?i=laravel,vue,bootstrap,mysql" alt="Laravel, Vue, Bootstrap, MySQL" />
-
-**Tools & Environment**
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,figma" alt="Linux, Ubuntu, Git, GitHub, Figma" />
-
-</div>
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend** | PHP, Laravel, Python, MySQL, PostgreSQL |
+| **Frontend** | TypeScript, JavaScript, Next.js, React, HTML, CSS, Tailwind CSS, Bootstrap |
+| **ML & Workflow** | TensorFlow, Docker, Git, Postman, Figma |
 
 ---
 
-## 🚀 Featured Projects
+## GitHub activity
 
-| Project | Description | Language | Activity |
-|:---|:---|:---:|:---:|
-| 💰 [**DompetKu**](https://github.com/daldall/DompetKu) | Personal finance app to keep track of your money | ![Top language](https://img.shields.io/github/languages/top/daldall/DompetKu?style=flat-square) | ![Last commit](https://img.shields.io/github/last-commit/daldall/DompetKu?style=flat-square) |
-| 🤖 [**StudiiAI**](https://github.com/daldall/StudiiAI) | AI-powered study assistant | ![Top language](https://img.shields.io/github/languages/top/daldall/StudiiAI?style=flat-square) | ![Last commit](https://img.shields.io/github/last-commit/daldall/StudiiAI?style=flat-square) |
-| 🥤 [**drink-shop**](https://github.com/daldall/drink-shop) | Web-based drink store | ![Top language](https://img.shields.io/github/languages/top/daldall/drink-shop?style=flat-square) | ![Last commit](https://img.shields.io/github/last-commit/daldall/drink-shop?style=flat-square) |
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dikaalif&show_icons=true&hide_rank=false&bg_color=161b22&title_color=2dd4bf&text_color=e6edf3&icon_color=2dd4bf&border_color=6e7681&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=dikaalif&show_icons=true&hide_rank=false&bg_color=f6f8fa&title_color=0f766e&text_color=1f2328&icon_color=0f766e&border_color=6e7781&border_radius=6" />
+    <img alt="GitHub statistics for dikaalif" src="https://github-readme-stats.vercel.app/api?username=dikaalif&show_icons=true&hide_rank=false&bg_color=f6f8fa&title_color=0f766e&text_color=1f2328&icon_color=0f766e&border_color=6e7781&border_radius=6" width="420" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dikaalif&layout=compact&bg_color=161b22&title_color=2dd4bf&text_color=e6edf3&border_color=6e7681&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dikaalif&layout=compact&bg_color=f6f8fa&title_color=0f766e&text_color=1f2328&border_color=6e7781&border_radius=6" />
+    <img alt="Most used languages by dikaalif" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikaalif&layout=compact&bg_color=f6f8fa&title_color=0f766e&text_color=1f2328&border_color=6e7781&border_radius=6" width="300" height="165" />
+  </picture>
+</p>
+
+<details>
+<summary>Contribution graph</summary>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dikaalif&bg_color=161b22&color=e6edf3&line=2dd4bf&point=e6edf3&area=true&area_color=2dd4bf&hide_border=false" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dikaalif&bg_color=f6f8fa&color=1f2328&line=0f766e&point=1f2328&area=true&area_color=0f766e&hide_border=false" />
+  <img alt="Contribution activity graph for dikaalif" src="https://github-readme-activity-graph.vercel.app/graph?username=dikaalif&bg_color=f6f8fa&color=1f2328&line=0f766e&point=1f2328&area=true&area_color=0f766e&hide_border=false" width="840" height="300" />
+</picture>
+
+</details>
 
 ---
 
-## 📊 GitHub Activity
+## Contact
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daldall&theme=github_dark" width="100%" alt="GitHub profile summary" />
-
-<img src="https://streak-stats.demolab.com?user=daldall&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Open to collaboration and learning together
-
-*Feel free to reach out!*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="" />
-
-</div>
+Open for engineering discussions and project collaboration via [dikaalifprahara@gmail.com](mailto:dikaalifprahara@gmail.com) or [dikaalif.my.id](https://dikaalif.my.id).
