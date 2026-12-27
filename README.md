@@ -70,12 +70,13 @@ Weather forecast web app that sends **scheduled weather alerts over WhatsApp**.
 </td>
 <td width="50%" valign="top">
 
-### 🐍 [Dompet Pintar CLI](https://github.com/daldall/dompet-pintar-cli)
+### 💬 [WA Bot](https://github.com/daldall/wa-bot)
 
-Terminal finance assistant with budget reports, **savings and installment simulations**, and CSV storage.
+WhatsApp bot with **AI replies**, image generation, and a sticker maker. Based on [ahsanzizan/wa-bot](https://github.com/ahsanzizan/wa-bot).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CLI](https://img.shields.io/badge/CLI-4D4D4D?style=flat-square&logo=gnubash&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Bot-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
 
 </td>
 </tr>
