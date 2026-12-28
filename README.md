@@ -79,17 +79,6 @@ WhatsApp bot with **AI replies**, image generation, and a sticker maker. Based o
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
-
-### 💬 [WA Bot](https://github.com/daldall/wa-bot)
-
-WhatsApp bot with **AI replies**, image generation, and a sticker maker. Based on [ahsanzizan/wa-bot](https://github.com/ahsanzizan/wa-bot).
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_Bot-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
-
-</td>
 </tr>
 </table>
 
