@@ -93,17 +93,6 @@ Digital wedding invitation builder with **multiple themes**, RSVP, guest list im
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
-
-### 🕒 [Absensi Karyawan](https://github.com/daldall/absensi-karyawan)
-
-Employee attendance system using **QR codes and GPS**, with shifts, leave requests, and Excel import/export. Based on [ikhsan3adi/absensi-karyawan-gps-barcode](https://github.com/ikhsan3adi/absensi-karyawan-gps-barcode).
-
-![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire_3-4E56A6?style=flat-square&logo=livewire&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-</td>
 </tr>
 </table>
 
